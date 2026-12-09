@@ -1,0 +1,10 @@
+{
+  "schema": 1,
+  "id": "shadowz",
+  "kind": "effect",
+  "style": "delay",
+  "family": "Delay",
+  "tags": ["pitch-shifter", "multi-tap", "filter", "envelope-follower", "octave", "tempo-sync", "pedal-style", "circuit-bent"],
+  "clap": ["audio-effect", "delay", "pitch-shifter", "filter", "stereo"],
+  "vst3": "Fx|Delay"
+}

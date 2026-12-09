@@ -1,0 +1,28 @@
+{
+  "name": "Shadowz",
+  "manufacturer": "GreasyCratez",
+  "version": "0.1.1",
+  "format": "vst2",
+  "kind": "effect",
+  "uid": "Shdz",
+  "numInputs": 2,
+  "numOutputs": 2,
+  "category": "Effect",
+  "shortName": "SHADOWZ",
+  "knobs": [
+    { "parameter": 1, "label": "Time" },
+    { "parameter": 2, "label": "Span" },
+    { "parameter": 3, "label": "Filter" }
+  ],
+  "shiftKnobs": [
+    { "parameter": 4, "label": "Mode" },
+    { "parameter": 9, "label": "Width" },
+    { "parameter": 10, "label": "Sync" }
+  ],
+  "file32": "VST/shadowz-arm32.so",
+  "file64": "VST/shadowz-arm64.so",
+  "description": "A three-mode subharmonic multi-delay in the style of the Time Shadows II: TIME, SPAN and FILTER on a three-way mode switch (SUB: fuzzed delay with a polyphonic sub octave and an envelope-driven resonant filter; WARP: repeats that climb and fall in pitch; MULTI: a four-tap delay with a pole-zero comb), six preset slots with Save and Recall, an expression assignment, MPC tempo sync, and a BENT page of circuit bends.",
+  "author": "GreasyCratez",
+  "url": "",
+  "license": "MIT"
+}
