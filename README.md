@@ -7,9 +7,9 @@ slots, MPC tempo sync, stereo width, an expression target and a BENT page of cir
 
 - uid `Shdz`, version 0.1.2, effect (stereo in / stereo out), BENT rev GC-47 (brick board, a sundial in the copper).
 - Needs MPC OS 3.10.1 or later with External Plugin Support on. On the MPC Sample it runs as Knob FX (see below).
-- Status: 0.1.2 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Built and tested offline 2026-12-10 (validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged), released on GitHub 2026-12-10; not installed on an MPC, not seen there yet.
-- Earlier: 0.1.0 built and tested offline 2026-12-08; installed on the MPC Key 61 2026-12-08, not seen or heard there yet.
-- 0.1.1: skin only (new face, hardware and outboard panel); built and tested offline 2026-12-08; installed on the MPC Key 61 2026-12-08 (app restarted), not seen or heard there yet.
+- Status: 0.1.2 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Built and tested offline 2026-12-10 (validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged), released on GitHub 2026-12-10; tested on the MPC Key 61 (MPC OS 3.10.1.12) on 2026-12-10.
+- Earlier: 0.1.0 built and tested offline 2026-12-08; installed on the MPC Key 61 2026-12-08.
+- 0.1.1: skin only (new face, hardware and outboard panel); built and tested offline 2026-12-08; installed on the MPC Key 61 2026-12-08 (app restarted).
 
 ## Look
 
@@ -63,7 +63,7 @@ SPAN; Bend Off bit-identical; Init within +0.8 dB of bypass. CPU about 0.3 % of 
 
 The real pedal's exact circuit and presets are not copied; the sweep ranges, wet levels and slot defaults are our
 reading of its manual (docs/DESIGN.md). The shifters' grains lock to the played note's period (sub level flat within 0.5 dB, E2 to E6); chords and
-noise fall back to fixed grains and can thin out on some notes. WARP has a minimum delay of about 26 ms. No MIDI (effect). Not heard on hardware.
+noise fall back to fixed grains and can thin out on some notes. WARP has a minimum delay of about 26 ms. No MIDI (effect).
 
 ## Licence and Contact
 
