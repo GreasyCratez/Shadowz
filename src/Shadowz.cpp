@@ -20,6 +20,7 @@
 // MIDI: the MPC gives effects no MIDI and the real pedal has none, so there is no MIDI code.
 
 #include "mpc_plugin.h"
+#include "gc_preset_report.h"   // the MPC's knobs follow a preset pick
 #include "shadow_engine.h"
 #include "shadow_map.h"
 #include "shadow_params.h"
@@ -177,7 +178,7 @@ private:
         i.name = "Shadowz";
         i.vendor = "GreasyCratez";
         i.uniqueId = MPC_FOURCC('S', 'h', 'd', 'z');   // == "uid" in plugin.json
-        i.version = 1000;
+        i.version = 1030;
         i.isInstrument = false;
         i.numInputs = 2;
         i.numOutputs = 2;
@@ -215,4 +216,4 @@ private:
     PresetLogic pre_;
 };
 
-MPC_PLUGIN_ENTRY(Shadowz)
+GC_PLUGIN_ENTRY(Shadowz)
