@@ -45,3 +45,26 @@ Real pedal vs ours (skin only; all controls and Q-Link slots unchanged):
 Still differs from the photo: no small diagrams under the labels (time / span / filter glyphs), no second-language style
 maker lines, the footswitch hex is a little larger, the print is less serpentine, and the Z-only fill replaces the real
 word's fully outlined letters. Not seen on the MPC screen.
+
+## 3D face (0.2.0, 2026-12-18)
+
+Skin only, asked for by the owner ("a 3d version ... follow our handbook and recent 3d style"): same colour, layout,
+wordmark, lamp and moire spin as 0.1.x, now a path-traced object on the butcher-block desk with the deck beside it
+(handbook `pedal-3d-process.md`, `desk-and-margins.md`). The 0.1.3 skin is in `build/backup-skin-0.1.3/`.
+
+- `tools/face_geom.py` positions, `tools/face_paint.py` the print and the cap's spun texture, `tools/desk_wood.py`
+  (house asset) the wood, `tools/render_pedal.py` the Blender bake. Checked-in results in `tools/chassis/`; the build
+  never needs Blender. Order: face_paint, desk_wood `--out tools/chassis`, render_pedal `-- --desk`, render_pedal
+  (`-- --cpu --samples=128` when the GPU is busy; `-- --dry` to check framing).
+- Real geometry: box with rolled edge, four knurled rings with spun caps, mini toggle (three rendered positions),
+  Recall dome (green / red patches), SAVE key (two patches), hex-nut footswitch with the warm button, two jacks on the
+  back and the expression jack on the right. Live: pointer strips (nose + line on the cap), the 2D LED, the patches.
+- New on the print, now that the value slots moved to the deck: our own small signs under the four names (fading
+  repeats, two arrows, a low-pass slope, an endless loop), after the real box's diagrams.
+- Logo: the Greasy.wtf mark in the violet footer (where the makers' names sit) and on the deck header; the old
+  GREASYCRATEZ text and crate icon are gone.
+- The Q-Link columns moved from the pedal face to the deck (same controls, same order, `Q-Links.json` unchanged); the
+  pedal's controls stay as touch duplicates. The deck's knobs are the 0.1.3 lit knob (owner-rated A).
+- Not seen on an MPC.
+- make_skin.py fades the plate's shadow out at the deck's edge (a baked shadow cannot fall on a live knob) and gives the
+  SAVE key and BENT's three Hours keys a 48 px touch area with a clear margin (BENT looks exactly as before).

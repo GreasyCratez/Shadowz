@@ -5,28 +5,30 @@ A subharmonic / pitch-shifting / multi-tap delay for Akai MPC standalones. Model
 original anywhere in the plugin. Three delay "modes" share one feedback loop, a mood-named preset rotary with six
 slots, MPC tempo sync, stereo width, an expression target and a BENT page of circuit bends.
 
-- uid `Shdz`, version 0.1.3, effect (stereo in / stereo out), BENT rev GC-47 (brick board, a sundial in the copper).
+- uid `Shdz`, version 0.2.0, effect (stereo in / stereo out), BENT rev GC-47 (brick board, a sundial in the copper).
 - Needs MPC OS 3.10.1 or later with External Plugin Support on. On the MPC Sample it runs as Knob FX (see below).
-- Status: 0.1.2 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Built and tested offline 2026-12-10 (validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged), released on GitHub 2026-12-10; tested on the MPC Key 61 (MPC OS 3.10.1.12) on 2026-12-10.
+- Status: 0.2.0 (2026-12-18): skin only, the 3D face (below). Built and tested offline; tested on the MPC Key 61 (MPC OS 3.11.0.12), 2026-12-19.
+- Earlier: 0.1.2 (2026-12-10): skin only: the status LEDs glow when on and stay dark when off, so a footswitch's state reads at a glance (`tools/led_glow.py`). Built and tested offline 2026-12-10 (validator 0 errors / 0 warnings, host_sim PASS, Q-Links unchanged), released on GitHub 2026-12-10; tested on the MPC Key 61 (MPC OS 3.10.1.12) on 2026-12-10.
 - Earlier: 0.1.0 built and tested offline 2026-12-08; installed on the MPC Key 61 2026-12-08.
 - 0.1.1: skin only (new face, hardware and outboard panel); built and tested offline 2026-12-08; installed on the MPC Key 61 2026-12-08 (app restarted).
 
 ## Look
 
-An upright satin-silver die-cast box printed in one violet ink: a crisp moire of our own (rings that open from the
-footswitch like a sundial's shadows and double as record grooves, with a fine bright groove every fourth band), a violet
-OUT / power / IN header, white-outlined violet block-capital names straight on the print (value readouts in slim violet
-slots), four spun-aluminium knobs with black pointers, a nickel mini toggle for the mode, a lit Recall switch, a SAVE key,
-a red LED jewel, one chrome footswitch, jack nuts on the top edge, the SHADOWZ block wordmark with its long drop shadow
-and a violet GREASYCRATEZ footer. The outboard unit beside it (Level, Width, Exp, Sync, mode / expression / slot keys)
-is the same print inverted (violet ground, silver lettering).
+A path-traced 3D pedal lying on a butcher-block desk, with the control deck beside it. The pedal is an upright
+satin-silver die-cast box printed in one violet ink: a crisp moire of our own (rings that open from the footswitch like a
+sundial's shadows and double as record grooves), a violet OUT / power / IN header, white-outlined violet block capitals
+with our own small signs under them, four spun-aluminium knobs in black knurled rings, a nickel mini toggle for the mode,
+a lit Recall dome, a SAVE key, a red LED jewel, a hex-nut footswitch with its warm button, jacks on the back and the
+right wall, the SHADOWZ wordmark and the Greasy.wtf mark in the violet footer. The deck is the same print inverted
+(violet ground, silver lettering): the four Q-Link columns with their values, keys for the mode, the expression target
+and the six preset slots.
 
 ## Controls
 
-PEDAL page: TIME (25 ms to 1.4 s, or a note division with SYNC), SPAN (repeats; in SUB it also adds a second sub
+PEDAL page: the controls sit on the deck and again as touch controls on the pedal. TIME (25 ms to 1.4 s, or a note division with SYNC), SPAN (repeats; in SUB it also adds a second sub
 octave above 50 %, in WARP it sets the interval 3 to 12 semitones, in MULTI it sets the tap spread), FILTER (SUB:
 envelope-following low-pass plus input gate; WARP: wet level; MULTI: low-pass cutoff plus comb), PRESET (slot 1-6),
-the mode toggle, SAVE, the lit Recall switch and the footswitch (engage). Outboard: LEVEL, WIDTH, EXP, EXP TO, SYNC.
+the mode toggle, SAVE, the lit Recall switch and the footswitch (engage). Deck only: LEVEL, WIDTH, EXP, EXP TO, SYNC.
 
 Modes: SUB (fuzzed delay with a polyphonic -12 st sub, -24 st second sub), WARP (two shifters, repeats climb and
 fall), MULTI (four taps, resonant low-pass, pole-zero comb).
@@ -80,6 +82,9 @@ All GreasyCratez plugins: [greasy.wtf/cratez](https://greasy.wtf/cratez).
 
 ## Changes
 
+* **0.2.0** (2026-12-18): Skin only: a new 3D pedal page (rendered box, knobs, toggle and switches on a butcher-block desk,
+  control deck beside it), and the Greasy.wtf mark in place of the old text signature. Sound, parameters and Q-Link
+  assignments unchanged; the BENT page is the same.
 * **0.1.3** (2026-12-12): picking a preset in the MPC's PRESET menu now moves the knobs on the screen to the preset's values. Before, the sound changed but the knobs kept showing the old settings. Sound and parameters unchanged.
 * **0.1.2** (2026-12-10): The status LED now glows when the pedal is on and stays dark when it is off, so the
   footswitch's state reads at a glance on the MPC screen. Skin only: sound, parameters and Q-Links unchanged.
