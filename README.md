@@ -1,5 +1,7 @@
 # Shadowz
 
+![Shadowz](docs/screenshots/shadowz.png)
+
 A subharmonic / pitch-shifting / multi-tap delay for Akai MPC standalones. Modelled on the Time Shadows II pedal
 (EarthQuaker Devices x Death By Audio), a GreasyCratez recreation: our own code and art, no brand, logo or text of the
 original anywhere in the plugin. Three delay "modes" share one feedback loop, a mood-named preset rotary with six
